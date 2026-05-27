@@ -1,0 +1,192 @@
+============================================
+Pipeline started at Mon May 25 08:04:44 UTC 2026
+============================================
+Pipeline started at Mon May 25 08:07:39 UTC 2026
+============================================
+Pipeline started at Mon May 25 08:11:07 UTC 2026
+[INGESTION] Completed successfully TO RAW ZONE
+validation failed: data/raw/*.csv is empty
+============================================
+Pipeline started at Mon May 25 08:13:16 UTC 2026
+[INGESTION] Completed successfully TO RAW ZONE
+validation failed: data/raw/*.csv is empty
+============================================
+Pipeline started at Mon May 25 08:34:02 UTC 2026
+[INGESTION] Completed successfully TO RAW ZONE
+[Validation] Completed successfully to RAW ZONE
+============================================
+Pipeline started at Mon May 25 08:36:52 UTC 2026
+[INGESTION] Completed successfully TO RAW ZONE
+[Validation] Completed successfully to RAW ZONE
+============================================
+Pipeline started at Mon May 25 08:51:45 UTC 2026
+[INGESTION] Completed successfully TO RAW ZONE
+[Validation] Completed successfully to RAW ZONE
+============================================
+Pipeline started at Mon May 25 09:16:11 UTC 2026
+[INGESTION] Completed successfully TO RAW ZONE
+[Validation] Completed successfully to RAW ZONE
+============================================
+Pipeline started at Mon May 25 09:17:30 UTC 2026
+[INGESTION] Completed successfully TO RAW ZONE
+[Validation] Completed successfully to RAW ZONE
+2026-05-25 12:03:04 [INFO] =======================================
+2026-05-25 12:03:04 [INFO] PIPELINE STARTED
+2026-05-25 12:03:04 [INFO] Environment validation successful
+2026-05-25 12:03:04 [INFO] Ingestion completed successfully
+2026-05-25 12:03:04 [ERROR] Invalid schema in /mnt/c/Users/ANIRBAN MONDAL/Desktop/Bash_Data_Platform/data/raw/sales.csv
+
+2026-05-25 12:37:23 [INFO] Ingestion completed successfully
+2026-05-25 12:38:51 [INFO] Validation successful
+2026-05-25 12:52:51 [INFO] Transformation step successful
+2026-05-25 13:31:32 [INFO] Database load successful
+2026-05-25 13:34:04 [INFO] =======================================
+2026-05-25 13:34:04 [INFO] PIPELINE STARTED
+2026-05-25 13:34:05 [INFO] Environment validation successful
+2026-05-25 13:34:05 [INFO] Ingestion completed successfully
+2026-05-25 13:34:05 [INFO] Validation successful
+2026-05-25 13:34:25 [INFO] Transformation step successful
+2026-05-25 13:34:25 [INFO] Database load successful
+2026-05-25 13:34:25 [INFO] Database backup completed
+2026-05-25 13:34:25 [INFO] Cleanup completed
+2026-05-25 13:34:26 [INFO] CPU Usage: 0.0
+2026-05-25 13:34:26 [INFO] Memory Usage: 767MB
+2026-05-25 13:34:26 [INFO] Disk Usage: 1%
+2026-05-25 13:34:26 [INFO] Old logs rotated
+2026-05-25 13:34:26 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-25 13:34:26 [INFO] =======================================
+2026-05-26 10:20:17 [INFO] =======================================
+2026-05-26 10:20:17 [INFO] PIPELINE STARTED
+2026-05-26 10:20:17 [INFO] Environment validation successful
+2026-05-26 10:20:17 [INFO] Ingestion completed successfully
+2026-05-26 10:20:17 [INFO] Validation successful
+2026-05-26 10:20:30 [INFO] Transformation step successful
+2026-05-26 10:26:27 [INFO] =======================================
+2026-05-26 10:26:27 [INFO] PIPELINE STARTED
+2026-05-26 10:26:27 [INFO] Environment validation successful
+2026-05-26 10:26:27 [INFO] Ingestion completed successfully
+2026-05-26 10:26:27 [INFO] Validation successful
+2026-05-26 10:26:34 [INFO] Transformation step successful
+2026-05-26 10:46:41 [INFO] Database load successful
+2026-05-26 10:56:01 [INFO] =======================================
+2026-05-26 10:56:01 [INFO] PIPELINE STARTED
+2026-05-26 10:56:01 [INFO] Environment validation successful
+2026-05-26 10:56:01 [INFO] Ingestion completed successfully
+2026-05-26 10:56:01 [INFO] Validation successful
+2026-05-26 10:57:01 [INFO] =======================================
+2026-05-26 10:57:01 [INFO] PIPELINE STARTED
+2026-05-26 10:57:01 [INFO] Environment validation successful
+2026-05-26 10:57:01 [INFO] Ingestion completed successfully
+2026-05-26 10:57:01 [INFO] Validation successful
+2026-05-26 10:58:01 [INFO] =======================================
+2026-05-26 10:58:01 [INFO] PIPELINE STARTED
+2026-05-26 10:58:01 [INFO] Environment validation successful
+2026-05-26 10:58:01 [INFO] Ingestion completed successfully
+2026-05-26 10:58:01 [INFO] Validation successful
+2026-05-26 10:59:01 [INFO] =======================================
+2026-05-26 10:59:01 [INFO] PIPELINE STARTED
+2026-05-26 10:59:01 [INFO] Environment validation successful
+2026-05-26 10:59:01 [INFO] Ingestion completed successfully
+2026-05-26 10:59:01 [INFO] Validation successful
+2026-05-26 11:00:01 [INFO] =======================================
+2026-05-26 11:00:01 [INFO] PIPELINE STARTED
+2026-05-26 11:00:01 [INFO] Environment validation successful
+2026-05-26 11:00:01 [INFO] Ingestion completed successfully
+2026-05-26 11:00:01 [INFO] Validation successful
+2026-05-26 11:01:01 [INFO] =======================================
+2026-05-26 11:01:01 [INFO] PIPELINE STARTED
+2026-05-26 11:01:01 [INFO] Environment validation successful
+2026-05-26 11:01:01 [INFO] Ingestion completed successfully
+2026-05-26 11:01:01 [INFO] Validation successful
+2026-05-26 11:01:40 [INFO] Transformation step successful
+2026-05-26 11:02:01 [INFO] =======================================
+2026-05-26 11:02:01 [INFO] PIPELINE STARTED
+2026-05-26 11:02:01 [INFO] Environment validation successful
+2026-05-26 11:02:01 [INFO] Ingestion completed successfully
+2026-05-26 11:02:01 [INFO] Validation successful
+2026-05-26 11:02:10 [INFO] Transformation step successful
+2026-05-26 11:02:12 [INFO] Transformation step successful
+2026-05-26 11:02:12 [INFO] Database load successful
+2026-05-26 11:02:13 [INFO] Database backup completed
+2026-05-26 11:02:13 [INFO] Cleanup completed
+2026-05-26 11:02:13 [INFO] CPU Usage: 0.0
+2026-05-26 11:02:13 [INFO] Memory Usage: 761MB
+2026-05-26 11:02:13 [INFO] Disk Usage: 1%
+2026-05-26 11:02:13 [INFO] Old logs rotated
+2026-05-26 11:02:13 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:02:13 [INFO] =======================================
+2026-05-26 11:02:38 [INFO] =======================================
+2026-05-26 11:02:38 [INFO] PIPELINE STARTED
+2026-05-26 11:02:38 [INFO] Environment validation successful
+2026-05-26 11:02:38 [INFO] Ingestion completed successfully
+2026-05-26 11:02:39 [INFO] Validation successful
+2026-05-26 11:02:47 [INFO] Transformation step successful
+2026-05-26 11:02:47 [INFO] Database load successful
+2026-05-26 11:02:47 [INFO] Database backup completed
+2026-05-26 11:02:48 [INFO] Cleanup completed
+2026-05-26 11:02:48 [INFO] CPU Usage: 0.0
+2026-05-26 11:02:48 [INFO] Memory Usage: 763MB
+2026-05-26 11:02:48 [INFO] Disk Usage: 1%
+2026-05-26 11:02:48 [INFO] Old logs rotated
+2026-05-26 11:02:48 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:02:48 [INFO] =======================================
+2026-05-26 11:03:01 [INFO] =======================================
+2026-05-26 11:03:01 [INFO] PIPELINE STARTED
+2026-05-26 11:03:01 [INFO] Environment validation successful
+2026-05-26 11:03:01 [INFO] Ingestion completed successfully
+2026-05-26 11:03:02 [INFO] Validation successful
+2026-05-26 11:03:12 [INFO] Transformation step successful
+2026-05-26 11:03:12 [INFO] Database load successful
+2026-05-26 11:03:13 [INFO] Database backup completed
+2026-05-26 11:03:13 [INFO] Cleanup completed
+2026-05-26 11:03:13 [INFO] CPU Usage: 0.0
+2026-05-26 11:03:13 [INFO] Memory Usage: 764MB
+2026-05-26 11:03:13 [INFO] Disk Usage: 1%
+2026-05-26 11:03:13 [INFO] Old logs rotated
+2026-05-26 11:03:13 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:03:13 [INFO] =======================================
+2026-05-26 11:04:01 [INFO] =======================================
+2026-05-26 11:04:01 [INFO] PIPELINE STARTED
+2026-05-26 11:04:01 [INFO] Environment validation successful
+2026-05-26 11:04:01 [INFO] Ingestion completed successfully
+2026-05-26 11:04:01 [INFO] Validation successful
+2026-05-26 11:04:13 [INFO] Transformation step successful
+2026-05-26 11:04:13 [INFO] Database load successful
+2026-05-26 11:04:13 [INFO] Database backup completed
+2026-05-26 11:04:13 [INFO] Cleanup completed
+2026-05-26 11:04:13 [INFO] CPU Usage: 0.0
+2026-05-26 11:04:13 [INFO] Memory Usage: 763MB
+2026-05-26 11:04:13 [INFO] Disk Usage: 1%
+2026-05-26 11:04:13 [INFO] Old logs rotated
+2026-05-26 11:04:13 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:04:13 [INFO] =======================================
+2026-05-26 11:05:01 [INFO] =======================================
+2026-05-26 11:05:01 [INFO] PIPELINE STARTED
+2026-05-26 11:05:01 [INFO] Environment validation successful
+2026-05-26 11:05:02 [INFO] Ingestion completed successfully
+2026-05-26 11:05:02 [INFO] Validation successful
+2026-05-26 11:05:09 [INFO] Transformation step successful
+2026-05-26 11:05:09 [INFO] Database load successful
+2026-05-26 11:05:09 [INFO] Database backup completed
+2026-05-26 11:05:09 [INFO] Cleanup completed
+2026-05-26 11:05:09 [INFO] CPU Usage: 0.0
+2026-05-26 11:05:09 [INFO] Memory Usage: 766MB
+2026-05-26 11:05:09 [INFO] Disk Usage: 1%
+2026-05-26 11:05:09 [INFO] Old logs rotated
+2026-05-26 11:05:09 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:05:09 [INFO] =======================================
+2026-05-26 11:06:02 [INFO] =======================================
+2026-05-26 11:06:02 [INFO] PIPELINE STARTED
+2026-05-26 11:06:02 [INFO] Environment validation successful
+2026-05-26 11:06:02 [INFO] Ingestion completed successfully
+2026-05-26 11:06:02 [INFO] Validation successful
+2026-05-26 11:06:12 [INFO] Transformation step successful
+2026-05-26 11:06:12 [INFO] Database load successful
+2026-05-26 11:06:13 [INFO] Database backup completed
+2026-05-26 11:06:13 [INFO] Cleanup completed
+2026-05-26 11:06:13 [INFO] CPU Usage: 2.3
+2026-05-26 11:06:13 [INFO] Memory Usage: 767MB
+2026-05-26 11:06:13 [INFO] Disk Usage: 1%
+2026-05-26 11:06:13 [INFO] Old logs rotated
+2026-05-26 11:06:14 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:06:14 [INFO] =======================================

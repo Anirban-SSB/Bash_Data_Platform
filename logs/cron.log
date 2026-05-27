@@ -1,0 +1,146 @@
+2026-05-26 10:56:01 [INFO] =======================================
+2026-05-26 10:56:01 [INFO] PIPELINE STARTED
+2026-05-26 10:56:01 [INFO] Environment validation successful
+2026-05-26 10:56:01 [INFO] Ingestion completed successfully
+2026-05-26 10:56:01 [INFO] Validation successful
+Traceback (most recent call last):
+  File "/mnt/c/Users/ANIRBAN MONDAL/Desktop/Bash_Data_Platform/processing/transform.py", line 3, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+2026-05-26 10:57:01 [INFO] =======================================
+2026-05-26 10:57:01 [INFO] PIPELINE STARTED
+2026-05-26 10:57:01 [INFO] Environment validation successful
+2026-05-26 10:57:01 [INFO] Ingestion completed successfully
+2026-05-26 10:57:01 [INFO] Validation successful
+Traceback (most recent call last):
+  File "/mnt/c/Users/ANIRBAN MONDAL/Desktop/Bash_Data_Platform/processing/transform.py", line 3, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+2026-05-26 10:58:01 [INFO] =======================================
+2026-05-26 10:58:01 [INFO] PIPELINE STARTED
+2026-05-26 10:58:01 [INFO] Environment validation successful
+2026-05-26 10:58:01 [INFO] Ingestion completed successfully
+2026-05-26 10:58:01 [INFO] Validation successful
+Traceback (most recent call last):
+  File "/mnt/c/Users/ANIRBAN MONDAL/Desktop/Bash_Data_Platform/processing/transform.py", line 3, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+2026-05-26 10:59:01 [INFO] =======================================
+2026-05-26 10:59:01 [INFO] PIPELINE STARTED
+2026-05-26 10:59:01 [INFO] Environment validation successful
+2026-05-26 10:59:01 [INFO] Ingestion completed successfully
+2026-05-26 10:59:01 [INFO] Validation successful
+Traceback (most recent call last):
+  File "/mnt/c/Users/ANIRBAN MONDAL/Desktop/Bash_Data_Platform/processing/transform.py", line 3, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+2026-05-26 11:00:01 [INFO] =======================================
+2026-05-26 11:00:01 [INFO] PIPELINE STARTED
+2026-05-26 11:00:01 [INFO] Environment validation successful
+2026-05-26 11:00:01 [INFO] Ingestion completed successfully
+2026-05-26 11:00:01 [INFO] Validation successful
+Traceback (most recent call last):
+  File "/mnt/c/Users/ANIRBAN MONDAL/Desktop/Bash_Data_Platform/processing/transform.py", line 3, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+2026-05-26 11:01:01 [INFO] =======================================
+2026-05-26 11:01:01 [INFO] PIPELINE STARTED
+2026-05-26 11:01:01 [INFO] Environment validation successful
+2026-05-26 11:01:01 [INFO] Ingestion completed successfully
+2026-05-26 11:01:01 [INFO] Validation successful
+orchestration/transform.sh: line 9: /mnt/c/Users/ANIRBAN: No such file or directory
+2026-05-26 11:02:01 [INFO] =======================================
+2026-05-26 11:02:01 [INFO] PIPELINE STARTED
+2026-05-26 11:02:01 [INFO] Environment validation successful
+2026-05-26 11:02:01 [INFO] Ingestion completed successfully
+2026-05-26 11:02:01 [INFO] Validation successful
+2026-05-26 11:02:11,823 [INFO] Transformation completed successfully
+2026-05-26 11:02:12 [INFO] Transformation step successful
+mysql: [Warning] Using a password on the command line interface can be insecure.
+2026-05-26 11:02:12 [INFO] Database load successful
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Error: 'Access denied; you need (at least one of) the PROCESS privilege(s) for this operation' when trying to dump tablespaces
+2026-05-26 11:02:13 [INFO] Database backup completed
+2026-05-26 11:02:13 [INFO] Cleanup completed
+2026-05-26 11:02:13 [INFO] CPU Usage: 0.0
+2026-05-26 11:02:13 [INFO] Memory Usage: 761MB
+2026-05-26 11:02:13 [INFO] Disk Usage: 1%
+2026-05-26 11:02:13 [INFO] Old logs rotated
+2026-05-26 11:02:13 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:02:13 [INFO] =======================================
+2026-05-26 11:03:01 [INFO] =======================================
+2026-05-26 11:03:01 [INFO] PIPELINE STARTED
+2026-05-26 11:03:01 [INFO] Environment validation successful
+2026-05-26 11:03:01 [INFO] Ingestion completed successfully
+2026-05-26 11:03:02 [INFO] Validation successful
+2026-05-26 11:03:12,652 [INFO] Transformation completed successfully
+2026-05-26 11:03:12 [INFO] Transformation step successful
+mysql: [Warning] Using a password on the command line interface can be insecure.
+2026-05-26 11:03:12 [INFO] Database load successful
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Error: 'Access denied; you need (at least one of) the PROCESS privilege(s) for this operation' when trying to dump tablespaces
+2026-05-26 11:03:13 [INFO] Database backup completed
+2026-05-26 11:03:13 [INFO] Cleanup completed
+2026-05-26 11:03:13 [INFO] CPU Usage: 0.0
+2026-05-26 11:03:13 [INFO] Memory Usage: 764MB
+2026-05-26 11:03:13 [INFO] Disk Usage: 1%
+2026-05-26 11:03:13 [INFO] Old logs rotated
+2026-05-26 11:03:13 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:03:13 [INFO] =======================================
+2026-05-26 11:04:01 [INFO] =======================================
+2026-05-26 11:04:01 [INFO] PIPELINE STARTED
+2026-05-26 11:04:01 [INFO] Environment validation successful
+2026-05-26 11:04:01 [INFO] Ingestion completed successfully
+2026-05-26 11:04:01 [INFO] Validation successful
+2026-05-26 11:04:12,918 [INFO] Transformation completed successfully
+2026-05-26 11:04:13 [INFO] Transformation step successful
+mysql: [Warning] Using a password on the command line interface can be insecure.
+2026-05-26 11:04:13 [INFO] Database load successful
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Error: 'Access denied; you need (at least one of) the PROCESS privilege(s) for this operation' when trying to dump tablespaces
+2026-05-26 11:04:13 [INFO] Database backup completed
+2026-05-26 11:04:13 [INFO] Cleanup completed
+2026-05-26 11:04:13 [INFO] CPU Usage: 0.0
+2026-05-26 11:04:13 [INFO] Memory Usage: 763MB
+2026-05-26 11:04:13 [INFO] Disk Usage: 1%
+2026-05-26 11:04:13 [INFO] Old logs rotated
+2026-05-26 11:04:13 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:04:13 [INFO] =======================================
+2026-05-26 11:05:01 [INFO] =======================================
+2026-05-26 11:05:01 [INFO] PIPELINE STARTED
+2026-05-26 11:05:01 [INFO] Environment validation successful
+2026-05-26 11:05:02 [INFO] Ingestion completed successfully
+2026-05-26 11:05:02 [INFO] Validation successful
+2026-05-26 11:05:08,903 [INFO] Transformation completed successfully
+2026-05-26 11:05:09 [INFO] Transformation step successful
+mysql: [Warning] Using a password on the command line interface can be insecure.
+2026-05-26 11:05:09 [INFO] Database load successful
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Error: 'Access denied; you need (at least one of) the PROCESS privilege(s) for this operation' when trying to dump tablespaces
+2026-05-26 11:05:09 [INFO] Database backup completed
+2026-05-26 11:05:09 [INFO] Cleanup completed
+2026-05-26 11:05:09 [INFO] CPU Usage: 0.0
+2026-05-26 11:05:09 [INFO] Memory Usage: 766MB
+2026-05-26 11:05:09 [INFO] Disk Usage: 1%
+2026-05-26 11:05:09 [INFO] Old logs rotated
+2026-05-26 11:05:09 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:05:09 [INFO] =======================================
+2026-05-26 11:06:02 [INFO] =======================================
+2026-05-26 11:06:02 [INFO] PIPELINE STARTED
+2026-05-26 11:06:02 [INFO] Environment validation successful
+2026-05-26 11:06:02 [INFO] Ingestion completed successfully
+2026-05-26 11:06:02 [INFO] Validation successful
+2026-05-26 11:06:12,622 [INFO] Transformation completed successfully
+2026-05-26 11:06:12 [INFO] Transformation step successful
+mysql: [Warning] Using a password on the command line interface can be insecure.
+2026-05-26 11:06:12 [INFO] Database load successful
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Error: 'Access denied; you need (at least one of) the PROCESS privilege(s) for this operation' when trying to dump tablespaces
+2026-05-26 11:06:13 [INFO] Database backup completed
+2026-05-26 11:06:13 [INFO] Cleanup completed
+2026-05-26 11:06:13 [INFO] CPU Usage: 2.3
+2026-05-26 11:06:13 [INFO] Memory Usage: 767MB
+2026-05-26 11:06:13 [INFO] Disk Usage: 1%
+2026-05-26 11:06:13 [INFO] Old logs rotated
+2026-05-26 11:06:14 [INFO] PIPELINE COMPLETED SUCCESSFULLY
+2026-05-26 11:06:14 [INFO] =======================================
